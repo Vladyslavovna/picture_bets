@@ -51,7 +51,7 @@ const CARD_DATA = [
     // Каждая картинка должна быть в папке "images"
 ];
 
-const TOTAL_QUESTIONS = CARD_DATA.length;
+const TOTAL_QUESTIONS = 50;
 const QUESTION_TYPES = ["choice-number", "choice-image", "text-input"]; // Доступные типы вопросов
 
 // =======================================================
